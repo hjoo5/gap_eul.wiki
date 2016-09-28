@@ -2,8 +2,8 @@
 
 팀 이름 : gap_eul  
 팀원 :  
->[양준혁](JoonHyukYang.github.io)  
->[오현주](hjoo5.github.io)
+>[양준혁](https://JoonHyukYang.github.io)  
+>[오현주](https://hjoo5.github.io)
 
 언어 : C  
 프로젝트 : CLI 환경에서의 코드에디터  
