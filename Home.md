@@ -5,4 +5,5 @@ Welcome to the gap_eul wiki!
 언어 : ?  
 프로젝트 : ?  
 
-링크 :JoonHyukYang.github.io  hjoo5.github.io  
+링크 :  JoonHyukYang.github.io  
+        hjoo5.github.io  
